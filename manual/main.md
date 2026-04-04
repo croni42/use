@@ -72,7 +72,7 @@ specification.[^2]
 > Both UIs are functionally identical and can even be opened in parallel
 > on the same model, so you can pick whichever fits your workflow.
 
-This command will compile and check the file `Cars.use`. There are
+This command will compile and check the file [Cars.use](../documentation/examples/Cars.use). There are
 currently two kinds of user interfaces which can be used simultaneously.
 The first one is a command line interface where you enter commands at a
 prompt. The output should be similar to the following.
