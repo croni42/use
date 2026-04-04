@@ -27,7 +27,7 @@ in [5] and [6].
 
 ## Installation
 
-To install USE, read the instructions in the [INSTALL](INSTALL) file.
+To install USE, read the instructions in the [INSTALL.md](INSTALL.md) file.
 
 ## Getting started
 

@@ -1,7 +1,7 @@
 @echo off
 
 REM Start script for Windows.
-REM Copyright (c) 2001-2025
+REM Copyright (c) 2001-2026
 
 if "%OS%"=="Windows_NT" @setlocal
 
@@ -10,12 +10,12 @@ rem Add -Xss20m to VMARGS when using the generator
 set VMARGS=
 
 set BIN_DIR=%~dp0
-set USE_HOME=%BIN_DIR%..
+set USE_HOME=%BIN_DIR%
 set USE_JAR="%USE_HOME%\lib\use-gui.jar"
 set JAVAFX_LIB="%USE_HOME%\lib\javafx-sdk-21.0.5\lib"
 
 IF NOT EXIST %USE_JAR% (
-	echo Cannot find USE executable. Please provide correct path to use.jar.
+	echo Cannot find USE executable. Please provide correct path to use-gui.jar.
 	goto end
 )
 

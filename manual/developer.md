@@ -23,5 +23,9 @@ Getting a working project in Eclipse does not require many steps.
 * In the upcoming view select ```org.tzi.use.main```
 * USE should now start
 
+## Running USE from IntelliJ
+* Follow the steps of [INSTALL.md](../INSTALL.md)
+* Right-click on the use-gui.jar found in `use-gui/target/classes/bin/lib` - run   
+
 ## Plugins
 How to use Plugins is described in [plugins.md](plugins.md)
